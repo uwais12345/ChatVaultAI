@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fbfaf7; /* Warm white/cream like Claude */
+  --foreground: #1f1f1e;
+  --sidebar: #f3efe6;
+  --card: #ffffff;
+  --border: #e6e0d3;
+  --accent: #d97706; /* Warm amber */
+  --accent-hover: #b45309;
+  --accent-light: #fef3c7;
+  --user-bubble: #f4f0e6;
+}
+
+.dark {
+  --background: #191919;
+  --foreground: #ececec;
+  --sidebar: #1e1e1e;
+  --card: #252525;
+  --border: #333333;
+  --accent: #f59e0b;
+  --accent-hover: #d97706;
+  --accent-light: #78350f;
+  --user-bubble: #2a2a2a;
+}
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-sidebar: var(--sidebar);
+  --color-card: var(--card);
+  --color-border: var(--border);
+  --color-accent-primary: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-light: var(--accent-light);
+  --color-user-bubble: var(--user-bubble);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Custom scrollbars for a premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 4px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #4b5563;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+}
